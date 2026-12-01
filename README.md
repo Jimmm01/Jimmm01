@@ -2,7 +2,7 @@
   <img src="https://github.com/Jimmm01/Jimmm01/blob/main/images/covergithub.jpg" width="180" alt="Irfan Hazim">
 </p>
 
-<h1 align="center">Hi 👋, I'm Irfan Hazim</h1>
+<h1 align="center">Hello👋, I'm Irfan Hazim</h1>
 
 <p align="center">
   A <b>Data Engineering</b> student who enjoys programming, technology, and building solutions with data.
