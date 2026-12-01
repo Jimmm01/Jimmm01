@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/images/profile.jpg" width="180" alt="Irfan Hazim">
+  <img src="https://github.com/Jimmm01/Jimmm01/blob/main/images/covergithub.jpg" width="180" alt="Irfan Hazim">
 </p>
 
 <h1 align="center">Hi 👋, I'm Irfan Hazim</h1>
