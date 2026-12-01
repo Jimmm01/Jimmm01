@@ -40,7 +40,7 @@
 
 ## 👋 Welcome
 
-Welcome to my ePortfolio. I'm a first-year Data Engineering student at UTM with interests in data, AI, and programming. This site collects my education, achievements, leadership experience, and the projects I'm building along the way. Use the menu above to explore.
+Welcome to my GitHub profile. I'm a first-year Data Engineering student at UTM with interests in data, AI, and programming. This site collects my education, achievements, leadership experience, and the projects I'm building along the way. Use the menu above to explore.
 
 ## ✨ At a Glance
 
