@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="photo_2026-09-13_22-36-12.jpg" width="180" style="border-radius: 50%;">
+  <img src="https://github.com/Jimmm01/Jimmm01/blob/main/images/covergithub.jpg" width="180" style="border-radius: 50%;">
 </p>
 
 <h1 align="center">Hi 👋, I'm Irfan Hazim</h1>
